@@ -6,8 +6,7 @@ Bem vindo a Bíblia dos Estudos
 # Inglês 
 
 ***
-
-> ###  Verb to be
+### Verb to be
 "Verb to be" é o sujeito da frase
 1. I______Am--Eu
 2. You____Are-Você
@@ -18,7 +17,6 @@ Bem vindo a Bíblia dos Estudos
 7. They___Are-Eles
 
 ***
-
 > ## Exemplos de usos:
 > Affirmative
 * I am a doctor
@@ -34,5 +32,20 @@ Bem vindo a Bíblia dos Estudos
 * Is He a teacher
 
 ***
+### Possesive Adjectives
+1. I____My/meu ou minha
+2. You__Your/seu e sua
+3. He___His/dele
+4. She__Her/dela
+5. It___Its/dele e dela ( para animais e objetos)
+6. We___Our/nosso e nossa
+7. You__Yours/seus e suas
+8. They_Their/deles e delas ( para tudo)
 
+***
+
+## Exemplos:
+* Her car is red ( O carro DELA é vermelho)
+* His job is in hospital ( O emprego DELE é num hospital) 
+* MY camera is great ( MINHA câmera é ótima)
 
