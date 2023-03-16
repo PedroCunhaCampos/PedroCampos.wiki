@@ -3,8 +3,8 @@
 ***
 * .Na Idade Moderna, a Europa havia uma sociedade hierarquizada no qual o clero e a nobreza eram classes dominantes, isentas de impostos e possuíam as maiores propriedades de terra. 
 * .Os camponeses, a burguesia e os trabalhadores das cidades, por serem considerados inferiores, pagavam altíssimos impostos.
-* .Em relação à economia, os Estados Modernos estabeleceram o modelo mercantilista.
-
+* .Em relação à economia: os Estados Modernos estabeleceram o modelo mercantilista.
+* .Na política: 
 ###  Mercantilismo
 Eram um conjunto de práticas que visava o acumulo de metais preciosos e enriquecer o Estado. Havia praticas como:
 * Protecionismo
