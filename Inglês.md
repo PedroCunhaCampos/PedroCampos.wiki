@@ -94,31 +94,80 @@
 ***
 ## Numeros
 > Numbers
-1. One
-2. Two
-3. Three 
-4. Four
-5. Five
-6. Six
-7. Seven
-8. Eight
-9. Nine
-10. Ten
-11. eleven
-12. twelve
-13. Thirteen
-14. Fourteen
-15. Fiveteen
-16. Sixteen
-17. Seventeen
-18. Eighteen
-19. Nineteen
-20. Twenty
-30. Thirty
-40. Forty
-50. Fifty
-60. Sixty
-70. Seventy
-80. Eighty
-90. Ninety
-100. One Hundred
+* 1 One
+* 2 Two
+* 3 Three 
+* 4 Four
+* 5 Five
+* 6 Six
+*  7 Seven
+* 8 Eight
+* 9 Nine
+* 10 Ten
+* 11 eleven
+* 12 twelve
+* 13 Thirteen
+* 14 Fourteen
+* 15 Fiveteen
+* 16 Sixteen
+* 17 Seventeen
+* 18 Eighteen
+* 19 Nineteen
+* 20 Twenty
+* 30 Thirty
+* 40 Forty
+* 50 Fifty
+* 60 Sixty
+* 70 Seventy
+* 80 Eighty
+* 90 Ninety
+* 100 One Hundred
+
+***
+### Categorias de objetos
+> Object Category
+* Animals - Animais
+1. Lion
+2. Monkey
+* Food - Comida
+1. Banana
+2. Chocolate
+* Places - Lugares
+1. Hospital
+2. Park
+* Sports - Esportes
+1. Football
+2. Tennis
+* Technology - Tecnologia
+1. Camera
+2. Mobile phone
+
+***
+# Alfabeto
+> Alphabet
+1. A- ai
+2. B- bi
+3. C- ci
+4. D- di
+5. E- I
+6. F- efe
+7. G- gi
+8. H- eithe
+9. I- ai
+10. J- jay
+11. K- key
+12. L- el
+13. M- em
+14. N- en
+15. O- ou
+16. P- pi
+17. Q- qui
+18. R- arr
+19. S ess
+20. T ti
+21. U uu
+22. V vi
+23. W dabal iul
+24. X exze
+25. Y uai
+26. Z zi
