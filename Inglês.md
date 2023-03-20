@@ -1,51 +1,111 @@
-Bem vindo a Bíblia dos Estudos
+# Inglês Cultura Inglesa
+
+### Objects
+* Bag -Mochila
+* Books - Livros
+* Keys - Chaves
+* Money - Dinheiro
+* Mobile phone - Celular
+* Notebook - Caderno
+* Pencil Case- Estojo
 
 ***
-
-
-# Inglês 
-
-***
-### Verb to be
-"Verb to be" é o sujeito da frase
-1. I______Am--Eu
-2. You____Are-Você
-3. He_____Is---Ele
-4. She____Is---Ela
-5. It_____Is----Usado para se referir a objeto
-6. We_____Are-Nós
-7. They___Are-Eles
+## A and AN
+> Use A para singular e se a próxima letra for uma consoante. Exemplo:
+* A teacher
+> Use AN para singular e se a próxima letra for uma consoante. Exemplo:
+* An apple
 
 ***
-> ## Exemplos de usos:
-> Affirmative
-* I am a doctor
-* You are a doctor
-* We are doctor
-> Negative
-* I am not a teacher
-* You are not a teacher
-* He is not a student
-> Interrogative/Interrogativo
-* Are you a student
-* Am I a doctor
-* Is He a teacher
+## Plural
+> Quase todos os substantivos adicionamos -s:
+* Bags
+* Keys
+> Substantivos acabados em -ch, -sh, -s, -ss or -x adicionamos -es:
+* Buses
+* Classes
+> Substantivos acabados em consoante + -y ou -y adicionamos -ies:
+* Cities
+* Stories
 
 ***
-### Possesive Adjectives
-1. I____My/meu ou minha
-2. You__Your/seu e sua
-3. He___His/dele
-4. She__Her/dela
-5. It___Its/dele e dela ( para animais e objetos)
-6. We___Our/nosso e nossa
-7. You__Yours/seus e suas
-8. They_Their/deles e delas ( para tudo)
+### Cores
+> Colors
+1. Black - Preto
+2. Blue  - Azul
+3. Red   - Vermelho
+4. Green - Verde
+5. Yellow- Amarelo
+6. Orange- Laranja
+7. Purple- Roxo
+8. Pink  - Rosa
+9. White - Branco
+10.Grey  - Cinza
+11.Brown - Marrom
 
 ***
+## Dias da semana
+> Days of the week
+1. Monday   - Segunda
+2. Tuesday  - Terça
+3. Wednesday - Quarta
+4. Thursday - Quinta
+5. Friday   - Sexta
+6. Saturday - Sábado
+7. Sunday   - Domingo
 
-## Exemplos:
-* Her car is red ( O carro DELA é vermelho)
-* His job is in hospital ( O emprego DELE é num hospital) 
-* MY camera is great ( MINHA câmera é ótima)
+***
+### Vocabulário: sala de aula
+> Vocabulary: the classroom
+1. Clock - Relogio
+2. Window - Janela
+3. Board - Quadro
+4. Door - Porta
+5. Poster - Poster
+6. Computer - Computador
+7. Desk - Mesa de Estudos
+8. Chair - Cadeira
 
+***
+# Gramatica: this, that, these, those
+> Grammar: this, that, these, those
+* This- Usado para um objeto perto no singular
+* That- Usado para um objeto longe no singular
+* These- Usado para um objeto perto no plural
+* Those- Usado para um objeto longe no plural
+> Exemplos:
+1. This is a chair.
+2. That is a clock
+3. These are our desks.
+4. Those a notebooks
+
+***
+### Instruções de sala de aula
+> Classroom instructions
+1. Look at the board - Olhe para o quadro
+2. Listen - Ouça 
+3. Don't write the answer - Não copie a resposta
+4. Work in pairs - Trabalhe em grupos
+5. Open your books at page - Abra seu livro na página
+6. Don't talk - Não fale
+7. Read the text - Leia o texto
+8. Copy this into your notebook - Copie isso em seu caderno
+
+***
+## Numeros
+> Numbers
+1. One
+2. Two
+3. Three 
+4. Four
+5. Five
+6. Six
+7. Seven
+8. Eight
+9. Nine
+10. Ten
+11. eleven
+12. twelve
+13. Thirteen
+14. fourteen
+15
