@@ -47,4 +47,16 @@ E etc.
 ### Despotismo esclarecido
 * Pela expansão do pensamento iluminista na Europa, alguns governantes europeus se inspiraram no movimento para buscar, de maneira sutil, reformar o Estado, modernizando o modo de governar. Com intuito de conter revoltas e movimentos populares dentro de seus territórios. Esses governantes queriam manter a estrutura do absolutismo monárquico.
 * A esses monarcas foi dado o nome déspotas esclarecidos.
-  
+
+***
+***
+
+## Revolução Puritana
+* O Antigo Regime reinou na Europa por centenas de anos, estabelecendo a politica absolutista e mercantil. A França é considerado um símbolo do absolutismo monárquico de todos os tempos.
+* O _absolutismo inglês_, marcado pela _dinastia Tudor_, rompeu com a Igreja Católico, tomou suas terras, criou a marinha britânica, formou colônias, ergueu um império ultramarino e impulsionou o tráfico de pessoas escravizadas. O declínio da família Tudor marcaria o inicio da crise do modelo absolutista inglês.
+* A monarca Elizabeth I, conhecida como "a rainha virgem" por nunca ter se casado, morreu em 1603 sem deixar herdeiros. Na busca de parentes para assumir o trono inglês, os _escoceses Stuarts_ eram os próximos na linha de sucessória. Os dois reis escoceses (Jaime I e Carlos I) sofreram com a movimentação social contra a Coroa : a _burguesia inglesa_, que se tornava cada vez mais poderosa, ainda era excluída de participação política, e uma _sociedade de privilégios_ mantinha seu status a sua isenção de impostos, sobrecarregando o _Terceiro Estado_.
+## A Revolução
+* O primeiro rei escocês, Jaime I, sucessor de Elizabeth I, com a intenção de fortalecer a recente Igreja Anglicana, inicia uma série de perseguições católicos e calvinistas. Garantindo inúmeros privilégios aos anglicanos, o rei ordenou o aumento de impostos e a criação de novos tributos com intenção de forçar a conversão de mais ingleses a nova Igreja. As medidas causaram grande insatisfação, principalmente entre católicos e puritanos, ocasionando conflitos em todo o reinado de Jaime I. Sua _forma autoritária de governar_ também gerou grande _insatisfação no parlamento_ inglês e desgastou a relação com políticos.
+* Aos poucos o próprio rei vai desfazendo as medidas liberais que haviam sido tomadas pela monarquia inglesa a fim de garantir uma relação estável com o parlamento. Após a morte de Jaime I, seu herdeiro Carlos I dá continuidade às _medidas autoritárias_, ordenando um novo aumento de impostos, sem o consentimento do parlamento.
+* Os membros do parlamento decidem se unir, então, e reivindicar mudanças na estrutura política inglesa. Levando a Inglaterra a uma _guerra civil_ que duraria três anos. Capturado pelo parlamento, _o rei foi condenado á morte_ e decapitado. A Revolução Puritana triunfava.
+
