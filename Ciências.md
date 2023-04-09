@@ -8,7 +8,7 @@
 
 ***
 
-# Componentes do sistema digestório
+# Componentes do sistema respiratório
 * Faringe: Uma passagem na garganta que conduz aos sistemas digestório e respiratório
 * Epiglote: É uma válvula que evita que o alimento entre nas vias aéreas quando você come, mas permanece aberta quando respira
 * Laringe: Em seguida vai para a Laringe , onde fica as cordas vocais
