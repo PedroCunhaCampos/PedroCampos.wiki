@@ -21,3 +21,18 @@
 
 ### Controle da respiração
 * A respiração e um processo involuntário. O nosso cérebro comanda a entrada e a saída de ar através de um musculo na região torácica chamado diafragma.
+
+***
+
+***
+# Sangue
+* Após a passagem dos alimentos pelo sistema digestório e do ar pelo sistema respiratório, os nutrientes e o oxigênio caem na corrente sanguínea. E através delas chega nas células no nosso organismo. Todo esse processo e realizado pelo sangue.
+* O sangue e composto por plasma, Glóbulos brancos, mais conhecidos como Leucócitos e glóbulos vermelhos, mais conhecido como hemácias.
+## Hemácias ou glóbulos vermelhos 
+ * A circulação de gases no nosso corpo ocorre através de células chamadas hemácias. Elas possuem em sua composição, a hemoglobina, que se associa aos gases da respiração, transportando-os pelo corpo.
+* Devido à importância do oxigênio, as hemácias precisam alcançar todos os locais do corpo.
+## Leucócitos ou glóbulos brancos 
+* Os agentes patogênicos infecciosos podem entrar em nosso organismo de diversas maneiras: pelo contato com o ar, pela água, alimentos ou por um ferimento na pele.
+* Os humanos precisam de células que percorrem o corpo todo para defendê-lo . É para isso que existem os glóbulos brancos ou leucócitos.
+* Quando um microrganismo estranho e detectado, desencadeia reações para combate-lo. Para cada tipo de resposta, existem diferentes tipos de leucócitos.
+1. 
