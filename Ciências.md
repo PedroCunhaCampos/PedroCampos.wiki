@@ -35,4 +35,7 @@
 * Os agentes patogênicos infecciosos podem entrar em nosso organismo de diversas maneiras: pelo contato com o ar, pela água, alimentos ou por um ferimento na pele.
 * Os humanos precisam de células que percorrem o corpo todo para defendê-lo . É para isso que existem os glóbulos brancos ou leucócitos.
 * Quando um microrganismo estranho e detectado, desencadeia reações para combate-lo. Para cada tipo de resposta, existem diferentes tipos de leucócitos.
-1. 
+1. Linfócitos: Fazem o reconhecimento de proteínas, se a proteína não for reconhecida como nosso, eles produzem os anticorpos.
+2. Plasmócitos: A ação dos linfócitos permite que o sistema imunológico memorize as células invasoras, com isso são capazes de produzir rapidamente os anticorpos específicos caso haja uma nova invasão
+3. Macrófagos: Elas realizam a fagocitose de partículas estranhas.
+
